@@ -4,7 +4,7 @@ App local que encontra negócios de Uberlândia com presença online fraca, dá 
 
 ## Por que fiz
 
-Fiquei desempregado e precisava de dinheiro rápido. Na mesma época vi um vídeo de um desenvolvedor de fora com um app parecido, para outro fim, e achei o design muito bonito e organizado. A ideia de juntar os negócios locais de Uberlândia e dar uma nota para cada um veio de mim. O vídeo foi o empurrão para começar.
+Eu estava procurando emprego e trabalhos como freelancer, e precisava de uma nova fonte de renda. Na mesma época vi um vídeo de um desenvolvedor de fora com um app parecido, para outro fim, e achei o design muito bonito e organizado. A ideia de juntar os negócios locais de Uberlândia e dar uma nota para cada um veio de mim. O vídeo foi o empurrão para começar.
 
 ## Como funciona
 
@@ -62,11 +62,13 @@ Aprendi de onde vêm os dados públicos de empresas no Brasil: a base aberta de 
 
 Hoje acho que o Radar chegou num ponto em que há pouco a melhorar. O que eu gostaria era de automatizar mais, por exemplo o envio de mensagens, mas a regra do projeto é que o contato é feito por mim.
 
-## Onde entra a IA
+## Como desenvolvi
 
-A ideia e as decisões do projeto são minhas: as regras acima, quais negócios recebem página e a aprovação de cada etapa. A execução, o código e as telas foram feitos por IA. Eu montei o conjunto de referências que a IA usa para criar as páginas de cada nicho.
+Desenvolvi o Radar com ferramentas de IA para programação, como o Claude Code, num processo que eu conduzi do começo ao fim. Dividi o projeto em etapas, defini as regras que o app não pode quebrar, aprovava o plano de cada etapa antes de começar e testava o resultado antes de seguir para a próxima. Cada decisão ficou registrada no repositório. Também montei a coleção de referências de sites que serve de base para as páginas de cada nicho.
 
-Dentro do produto, a busca, o filtro, a nota e o banco não usam IA: são regras fixas que dá para ler e testar. A IA entra em tarefas pontuais, como a auditoria de SEO de um site e a criação das páginas de proposta, e roda pelo Claude Code do meu computador, sem API paga. O pacote que vai para a IA não leva prints, telefones, e-mails nem nomes de sócios.
+## Onde entra a IA no produto
+
+Dentro do app, a busca, o filtro, a nota e o banco não usam IA: são regras fixas que dá para ler e testar. A IA entra em tarefas pontuais, como a auditoria de SEO de um site e a criação das páginas de proposta, e roda pelo Claude Code do meu computador, sem API paga. O pacote que vai para a IA não leva prints, telefones, e-mails nem nomes de sócios.
 
 ## Contato
 

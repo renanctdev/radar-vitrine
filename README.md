@@ -26,17 +26,19 @@ https://github.com/user-attachments/assets/efb6d13b-71b4-441f-83ad-a92883884550
 
 ## Uma página feita com o Radar
 
-Esta é uma proposta **não encomendada**: fiz para mostrar ao dono do negócio, que não é meu cliente (ainda). Ela está publicada com `noindex`, ou seja, não aparece no Google, e o WhatsApp e o e-mail da página são de exemplo até o negócio fechar.
+Esta é uma proposta **não encomendada**: fiz para mostrar ao dono do negócio, que não é meu cliente (ainda).
 
 ### Rooms Fitness (academia)
 
-Complexo esportivo no Umuarama, com academia, quadras e piscina no mesmo prédio, e sem site. A ideia era "um prédio, muitas salas: cada um da família treina o seu esporte, todos no mesmo endereço". A página traz a grade de horários de verdade, dia a dia. Os preços aparecem como "R$ XX" de propósito: a página nunca inventa um número, e o valor fica para o dono preencher.
+**[Abrir a página de demonstração](https://renanctdev.github.io/radar-vitrine/rooms/)** (funciona no celular e no computador)
 
-Nestas imagens, as **fotos do próprio negócio estão desfocadas**: vieram do perfil da academia no Google, e eu não as republico fora da página. As fotos nítidas são de banco de imagens grátis (Pexels).
+Complexo esportivo em Uberlândia, com academia, quadras e piscina no mesmo prédio, e sem site. A ideia era "um prédio, muitas salas: cada um da família treina o seu esporte, todos no mesmo endereço". A página tem salas que passam de lado, uma grade de horários por dia, um formulário que já abre o WhatsApp com a mensagem pronta e um texto que se acende conforme a pessoa rola a página. Os preços aparecem como "R$ XX" de propósito: a página nunca inventa um número, e o valor fica para o dono preencher.
 
-![Primeira tela da página da Rooms Fitness no computador, com a foto do prédio desfocada](paginas/rooms-computador.jpg)
+O link acima é uma **cópia de demonstração**: o nome e a logo são da academia, mas o endereço, as avaliações, os contatos e as fotos foram trocados por exemplos. A proposta de verdade, que eu mostro ao dono, usa as fotos da própria academia e as avaliações reais do Google.
 
-![Seções de horários e de planos da página da Rooms no computador](paginas/rooms-secoes.jpg)
+![Primeira tela da página de demonstração da Rooms Fitness no computador](paginas/rooms-computador.jpg)
+
+![Seções "As salas da Rooms" e "Avaliações" da página de demonstração no computador](paginas/rooms-secoes.jpg)
 
 ![Três telas da página da Rooms no celular](paginas/rooms-celular.jpg)
 

@@ -1,0 +1,27 @@
+CRÉDITOS: página de demonstração da Rooms Fitness, feita com o Radar
+
+Esta é uma cópia de demonstração de uma proposta não encomendada. Não é o site oficial da Rooms Fitness.
+Endereço, avaliações, contatos e fotos são de exemplo. O nome e a logo são do negócio.
+
+== FOTOS (todas do Pexels, licença do Pexels: uso comercial permitido, sem obrigação de dar crédito) ==
+São fotos ilustrativas: nenhuma é da Rooms Fitness.
+Link de cada foto: https://www.pexels.com/photo/NUMERO/
+
+- img/hero-computador.webp e img/fachada.webp  Pexels nº 7824271  "Glass Panel Building Exterior During Night Time"
+- img/card-musculacao.webp                     Pexels nº 7031705  "Interior of modern fitness club with various machines and equipment"
+- img/card-cross.webp                          Pexels nº 6796964  "A CrossFit Box with Equipment on a Steel Shelves Near a Gymnastic Rings"
+- img/card-lutas.webp                          Pexels nº 5424761  "Men Training Grappling in a Ring"
+- img/card-pilates.webp                        Pexels nº 25599821 "Pilates Reformer Machine in a Studio"
+- img/card-dancas.webp                         Pexels nº 5936039  "Group of People in a Fitness Class"
+- img/card-beach.webp                          Pexels nº 13648398 "Beach Volleyball on the Sandy Shore During Sunset"
+- img/card-aqua.webp                           Pexels nº 8028674  "A Swimming Pool with Clear Water"
+- img/vista.webp                               Pexels nº 1954524  "An on Treadmill"
+- img/aval-aparelhos.webp                      Pexels nº 8933584  "A Gym Interior"
+- img/aval-halteres.webp                       Pexels nº 4164760  "Black and Red Dumbbells on Rack"
+
+== FONTES (licença SIL Open Font License 1.1) ==
+- Unbounded (títulos): The Unbounded Project Authors. https://fonts.google.com/specimen/Unbounded
+- Manrope (texto): The Manrope Project Authors. https://fonts.google.com/specimen/Manrope
+
+== MAPA ==
+Mapa do Google Maps embutido na seção "Como chegar", mostrando só a cidade (endereço de exemplo).

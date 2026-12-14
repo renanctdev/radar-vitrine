@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Rooms Fitness | Página de demonstração do Radar</title>
+  <meta name="description" content="Página de demonstração feita com o Radar: proposta não encomendada para uma academia. Endereço, fotos e avaliações são de exemplo.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/icone.png">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="faixa-prop">Demonstração: não é o site oficial da Rooms</div>
+
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="#inicio" aria-label="Rooms Fitness, início da página">
+        <img src="img/logo.webp" width="131" height="30" alt="Rooms Fitness">
+      </a>
+      <div class="topo-fim">
+        <nav class="nav" aria-label="Seções da página">
+          <ul>
+            <li><a href="#salas">As salas</a></li>
+            <li><a href="#criancas">Crianças</a></li>
+            <li><a href="#horarios">Horários</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+            <li><a href="#como-chegar">Como chegar</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn--sm" href="https://wa.me/553400000000?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Rooms%20e%20quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener"><span class="so-cel">WhatsApp</span><span class="so-pc">Quero conhecer a Rooms</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- 1. Primeira tela -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-inicio">
+      <picture>
+        <source media="(min-width: 760px)" srcset="img/hero-computador.webp" width="1200" height="1040">
+        <img src="img/fachada.webp" width="739" height="1460" alt="Prédio de vidro iluminado à noite (foto ilustrativa)" fetchpriority="high">
+      </picture>
+      <div class="wrap">
+        <p class="hero-linha">Rooms Fitness, em Uberlândia</p>
+        <h1 id="titulo-inicio"><strong>Academia, quadras e piscina</strong> <span class="leve">no mesmo prédio.</span></h1>
+        <p class="hero-texto">Musculação das 5h às 22h, lutas, dança, pilates, cross, vôlei, beach tennis e natação. Cada um no seu esporte, a família inteira no mesmo lugar.</p>
+        <div class="hero-acoes">
+          <a class="btn" href="https://wa.me/553400000000?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Rooms%20e%20quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">Quero conhecer a Rooms</a>
+          <a class="link-claro" href="#horarios">Ver os horários</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. As salas da Rooms -->
+    <section class="sec" id="salas" aria-labelledby="titulo-salas">
+      <div class="wrap salas-cab">
+        <div>
+          <h2 class="tit tit--traco" id="titulo-salas"><strong>As salas da Rooms</strong></h2>
+          <p class="lead">Escolha por onde começar. Dá para trocar, somar e levar as crianças.</p>
+        </div>
+        <div class="setas">
+          <button class="seta" type="button" data-seta="anterior" aria-label="Salas anteriores">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="seta seta--prox" type="button" data-seta="proxima" aria-label="Próximas salas">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="fila" data-fila role="region" aria-label="Salas da Rooms: deslize para o lado">
+        <article class="sala" tabindex="0">
+          <img src="img/card-musculacao.webp" width="720" height="960" alt="Salão de musculação amplo, com aparelhos e janelas (foto ilustrativa)" loading="lazy">
+          <div class="sala-txt">
+            <h3>Musculação</h3>
+            <p>Segunda a sexta, das 5h às 22h. Sábado e domingo também.</p>
+          </div>
+        </article>
+        <article class="sala" tabindex="0">
+          <img src="img/card-cross.webp" width="720" height="960" alt="Box de cross com argolas, bolas e kettlebells (foto ilustrativa)" loading="lazy">
+          <div class="sala-txt">
+            <h3>Cross Rooms</h3>
+            <p>O box de cross, que também recebe as aulas de muay thai.</p>
+          </div>
+        </article>
+        <article class="sala" tabindex="0">
+          <img src="img/card-lutas.webp" width="720" height="960" alt="Dois atletas treinando luta no tatame (foto ilustrativa)" loading="lazy">
+          <div class="sala-txt">
+            <h3>Lutas</h3>
+            <p>Jiu-jitsu e muay thai, para adultos e crianças.</p>
+          </div>
+        </article>
+        <article class="sala" tabindex="0">
+          <img src="img/card-pilates.webp" width="720" height="960" alt="Estúdio de pilates com aparelho (foto ilustrativa)" loading="lazy">
+          <div class="sala-txt">
+            <h3>Pilates</h3>
+            <p>Estúdio com aparelhos de pilates.</p>
+          </div>
+        </article>
+        <article class="sala" tabindex="0">
+          <img src="img/card-dancas.webp" width="720" height="960" alt="Grupo em movimento numa aula de dança, em estúdio com janelas, à noite" loading="lazy">
+          <div class="sala-txt">
+            <h3>Danças</h3>
+            <p>Fitdance e K-Pop, à noite, na semana.</p>
+          </div>
+        </article>
+        <article class="sala" tabindex="0">
+          <img src="img/card-beach.webp" width="720" height="960" alt="Bola de vôlei na areia, ao lado da rede" loading="lazy">
+          <div class="sala-txt">
+            <h3>Rooms Beach</h3>
+            <p>Quadras de areia para vôlei, futevôlei e beach tennis.</p>
+          </div>
+        </article>
+        <article class="sala" tabindex="0">
+          <img src="img/card-aqua.webp" width="720" height="960" alt="Raias de natação e água azul de uma piscina" loading="lazy">
+          <div class="sala-txt">
+            <h3>Aqua Rooms</h3>
+            <p>Natação e hidroginástica.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. A família inteira: faixa vermelha -->
+    <section class="sec faixa-vermelha" id="criancas" aria-labelledby="titulo-familia">
+      <div class="wrap">
+        <h2 class="sr-only" id="titulo-familia">A família inteira na mesma academia</h2>
+        <figure class="citacao">
+          <blockquote>
+            <p>“Eu faço musculação enquanto meus filhos estão na natação.”</p>
+          </blockquote>
+          <figcaption>Aluna de exemplo</figcaption>
+        </figure>
+        <div class="criancas-grid">
+          <div>
+            <h3>Para as crianças</h3>
+            <p class="intro">Os pequenos treinam no mesmo prédio onde você faz a sua aula.</p>
+          </div>
+          <div>
+            <ul class="lista-kids">
+              <li><strong>Vôlei Kids</strong> <span>Segunda a quinta, de manhã e à noite</span></li>
+              <li><strong>Cross Kids</strong> <span>Terça e quinta, à noite</span></li>
+              <li><strong>Jiu-Jitsu Kids</strong> <span>Terça às 19h e sábado às 10h</span></li>
+              <li><strong>Muay Thai Kids</strong> <span>Segunda e quarta às 17h30</span></li>
+              <li><strong>Natação</strong> <span>Horários pelo WhatsApp</span></li>
+            </ul>
+            <a class="btn btn--branco" href="https://wa.me/553400000000?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Rooms%20e%20quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">Quero conhecer a Rooms</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. A semana na Rooms -->
+    <section class="sec sec--cinza" id="horarios" aria-labelledby="titulo-horarios">
+      <div class="wrap">
+        <h2 class="tit tit--traco" id="titulo-horarios"><strong>A semana na Rooms</strong> <span class="leve">das 6h30 às 21h</span></h2>
+
+        <div class="musc">
+          <p class="musc-nome">Musculação</p>
+          <dl>
+            <div><dt>Segunda a sexta</dt><dd>5h às 22h</dd></div>
+            <div><dt>Sábado</dt><dd>8h às 17h</dd></div>
+            <div><dt>Domingo</dt><dd>9h às 13h</dd></div>
+          </dl>
+        </div>
+
+        <div class="dias" role="tablist" aria-label="Dia da semana" data-dias hidden>
+          <button class="dia" type="button" role="tab" id="aba-seg" aria-controls="painel-seg" aria-selected="true" aria-label="Segunda-feira">Seg</button>
+          <button class="dia" type="button" role="tab" id="aba-ter" aria-controls="painel-ter" aria-selected="false" tabindex="-1" aria-label="Terça-feira">Ter</button>
+          <button class="dia" type="button" role="tab" id="aba-qua" aria-controls="painel-qua" aria-selected="false" tabindex="-1" aria-label="Quarta-feira">Qua</button>
+          <button class="dia" type="button" role="tab" id="aba-qui" aria-controls="painel-qui" aria-selected="false" tabindex="-1" aria-label="Quinta-feira">Qui</button>
+          <button class="dia" type="button" role="tab" id="aba-sex" aria-controls="painel-sex" aria-selected="false" tabindex="-1" aria-label="Sexta-feira">Sex</button>
+          <button class="dia" type="button" role="tab" id="aba-sab" aria-controls="painel-sab" aria-selected="false" tabindex="-1" aria-label="Sábado">Sáb</button>
+        </div>
+
+        <section class="painel" id="painel-seg" role="tabpanel" aria-labelledby="aba-seg" tabindex="0">
+          <h3 class="dia-nome">Segunda-feira</h3>
+          <ul class="grade">
+            <li><span class="hora">6h30</span><span class="aulas"><span class="pilula">Muay Thai</span><span class="pilula">Calistenia</span></span></li>
+            <li><span class="hora">7h</span><span class="aulas"><span class="pilula">Vôlei</span></span></li>
+            <li><span class="hora">8h</span><span class="aulas"><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">17h</span><span class="aulas"><span class="pilula">Futevôlei</span></span></li>
+            <li><span class="hora">17h30</span><span class="aulas"><span class="pilula">Muay Thai Kids</span></span></li>
+            <li><span class="hora">18h</span><span class="aulas"><span class="pilula">Futevôlei</span><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">18h30</span><span class="aulas"><span class="pilula">Jiu-Jitsu Adulto</span></span></li>
+            <li><span class="hora">19h</span><span class="aulas"><span class="pilula">Fitdance</span><span class="pilula">Vôlei</span><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">19h30</span><span class="aulas"><span class="pilula">Muay Thai</span></span></li>
+            <li><span class="hora">20h</span><span class="aulas"><span class="pilula">Calistenia</span><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">21h</span><span class="aulas"><span class="pilula">Futevôlei</span><span class="pilula">Vôlei</span></span></li>
+          </ul>
+        </section>
+        <section class="painel" id="painel-ter" role="tabpanel" aria-labelledby="aba-ter" tabindex="0" hidden>
+          <h3 class="dia-nome">Terça-feira</h3>
+          <ul class="grade">
+            <li><span class="hora">7h30</span><span class="aulas"><span class="pilula">Calistenia</span></span></li>
+            <li><span class="hora">8h</span><span class="aulas"><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">18h</span><span class="aulas"><span class="pilula">Muay Thai</span><span class="pilula">Cross Kids</span><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">18h30</span><span class="aulas"><span class="pilula">K-Pop</span></span></li>
+            <li><span class="hora">19h</span><span class="aulas"><span class="pilula">Cross Kids</span><span class="pilula">Jiu-Jitsu Kids</span><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">19h30</span><span class="aulas"><span class="pilula">Fitdance</span></span></li>
+            <li><span class="hora">20h</span><span class="aulas"><span class="pilula">Jiu-Jitsu Adulto</span><span class="pilula">Calistenia</span><span class="pilula">Vôlei</span></span></li>
+            <li><span class="hora">21h</span><span class="aulas"><span class="pilula">Vôlei</span></span></li>
+          </ul>
+        </section>
+        <section class="painel" id="painel-qua" role="tabpanel" aria-labelledby="aba-qua" tabindex="0" hidden>
+          <h3 class="dia-nome">Quarta-feira</h3>
+          <ul class="grade">
+            <li><span class="hora">6h30</span><span class="aulas"><span class="pilula">Muay Thai</span><span class="pilula">Calistenia</span></span></li>
+            <li><span class="hora">7h</span><span class="aulas"><span class="pilula">Vôlei</span></span></li>
+            <li><span class="hora">8h</span><span class="aulas"><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">17h</span><span class="aulas"><span class="pilula">Futevôlei</span></span></li>
+            <li><span class="hora">17h30</span><span class="aulas"><span class="pilula">Muay Thai Kids</span></span></li>
+            <li><span class="hora">18h</span><span class="aulas"><span class="pilula">Futevôlei</span><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">18h30</span><span class="aulas"><span class="pilula">Jiu-Jitsu Adulto</span></span></li>
+            <li><span class="hora">19h</span><span class="aulas"><span class="pilula">Fitdance</span><span class="pilula">Vôlei</span><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">19h30</span><span class="aulas"><span class="pilula">Muay Thai</span></span></li>
+            <li><span class="hora">20h</span><span class="aulas"><span class="pilula">Calistenia</span><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">21h</span><span class="aulas"><span class="pilula">Futevôlei</span><span class="pilula">Vôlei</span></span></li>
+          </ul>
+        </section>
+        <section class="painel" id="painel-qui" role="tabpanel" aria-labelledby="aba-qui" tabindex="0" hidden>
+          <h3 class="dia-nome">Quinta-feira</h3>
+          <ul class="grade">
+            <li><span class="hora">7h30</span><span class="aulas"><span class="pilula">Calistenia</span></span></li>
+            <li><span class="hora">8h</span><span class="aulas"><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">18h</span><span class="aulas"><span class="pilula">Muay Thai</span><span class="pilula">Cross Kids</span><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">18h30</span><span class="aulas"><span class="pilula">K-Pop</span></span></li>
+            <li><span class="hora">19h</span><span class="aulas"><span class="pilula">Cross Kids</span><span class="pilula">Vôlei Kids</span></span></li>
+            <li><span class="hora">19h30</span><span class="aulas"><span class="pilula">Fitdance</span></span></li>
+            <li><span class="hora">20h</span><span class="aulas"><span class="pilula">Jiu-Jitsu Adulto</span><span class="pilula">Calistenia</span><span class="pilula">Vôlei</span></span></li>
+            <li><span class="hora">21h</span><span class="aulas"><span class="pilula">Vôlei</span></span></li>
+          </ul>
+        </section>
+        <section class="painel" id="painel-sex" role="tabpanel" aria-labelledby="aba-sex" tabindex="0" hidden>
+          <h3 class="dia-nome">Sexta-feira</h3>
+          <ul class="grade">
+            <li><span class="hora">6h30</span><span class="aulas"><span class="pilula">Calistenia</span></span></li>
+            <li><span class="hora">18h30</span><span class="aulas"><span class="pilula">Jiu-Jitsu Adulto</span></span></li>
+            <li><span class="hora">19h30</span><span class="aulas"><span class="pilula">Muay Thai</span></span></li>
+          </ul>
+        </section>
+        <section class="painel" id="painel-sab" role="tabpanel" aria-labelledby="aba-sab" tabindex="0" hidden>
+          <h3 class="dia-nome">Sábado</h3>
+          <ul class="grade">
+            <li><span class="hora">10h</span><span class="aulas"><span class="pilula">Jiu-Jitsu Kids</span></span></li>
+          </ul>
+        </section>
+
+        <p class="nota-horarios">Natação, hidro, pilates e beach tennis: pergunte os horários pelo <a href="https://wa.me/553400000000" target="_blank" rel="noopener">WhatsApp</a>. Horários podem mudar: confirme antes de ir.</p>
+      </div>
+    </section>
+
+    <!-- 5. A vista -->
+    <section class="sec vista" id="estrutura" aria-labelledby="titulo-vista">
+      <div class="wrap vista-grid">
+        <figure>
+          <img src="img/vista.webp" width="720" height="860" alt="Pessoa correndo na esteira de frente para uma parede de vidro (foto ilustrativa)" loading="lazy">
+        </figure>
+        <div class="vista-texto">
+          <h2 class="sr-only" id="titulo-vista">A estrutura da Rooms</h2>
+          <p class="acende" data-acende>Salão de musculação, box de cross, tatame, estúdio de pilates, quadras de areia e piscina. Tudo no mesmo endereço.</p>
+          <figure class="vista-citacao">
+            <blockquote><p>“Correr olhando para fora deixa o treino bem mais leve.”</p></blockquote>
+            <figcaption><cite>Aluno de exemplo</cite></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Planos -->
+    <section class="sec" id="planos" aria-labelledby="titulo-planos">
+      <div class="wrap">
+        <h2 class="tit tit--traco" id="titulo-planos"><strong>Planos</strong> <span class="leve">para treinar do seu jeito</span></h2>
+        <div class="planos-grid">
+          <article class="plano">
+            <h3>Musculação</h3>
+            <p class="preco"><span class="valor">R$ XX</span> <span class="por">por mês</span></p>
+            <p class="desc">Segunda a sexta das 5h às 22h, fim de semana também.</p>
+            <a class="btn" href="https://wa.me/553400000000?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Rooms%20e%20quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">Quero conhecer a Rooms</a>
+          </article>
+          <article class="plano plano--meio">
+            <h3>Modalidades</h3>
+            <p class="preco"><span class="valor">R$ XX</span> <span class="por">por mês</span></p>
+            <p class="desc">Lutas, danças, cross, calistenia, pilates, vôlei e futevôlei.</p>
+            <a class="btn" href="https://wa.me/553400000000?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Rooms%20e%20quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">Quero conhecer a Rooms</a>
+          </article>
+          <article class="plano">
+            <h3>Aqua Rooms</h3>
+            <p class="preco"><span class="valor">R$ XX</span> <span class="por">por mês</span></p>
+            <p class="desc">Natação e hidroginástica.</p>
+            <a class="btn" href="https://wa.me/553400000000?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Rooms%20e%20quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">Quero conhecer a Rooms</a>
+          </article>
+        </div>
+        <p class="planos-nota">Valores e combinações pelo WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- 7. Avaliações -->
+    <section class="sec sec--cinza" id="avaliacoes" aria-labelledby="titulo-avaliacoes">
+      <div class="wrap">
+        <div class="aval-cab">
+          <h2 class="tit tit--traco" id="titulo-avaliacoes"><strong>Avaliações</strong></h2>
+          <p class="nota-google">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg>
+            <span>Avaliações de exemplo nesta demonstração</span>
+          </p>
+        </div>
+
+        <div class="mosaico">
+          <div class="col">
+            <figure class="rev">
+              <span class="aspas" aria-hidden="true">“</span>
+              <blockquote>Meus dois filhos fazem natação e jiu-jitsu aqui. Os professores têm paciência com as crianças, e eles adoram vir.</blockquote>
+              <figcaption><strong>Mãe de aluno</strong>, exemplo</figcaption>
+            </figure>
+            <figure class="foto-mosaico">
+              <img src="img/aval-aparelhos.webp" width="500" height="560" alt="Aparelhos de musculação (foto ilustrativa)" loading="lazy">
+            </figure>
+            <figure class="rev">
+              <span class="aspas" aria-hidden="true">“</span>
+              <blockquote>Professores de natação muito atenciosos. Recomendo.</blockquote>
+              <figcaption><strong>Aluna</strong>, exemplo</figcaption>
+            </figure>
+          </div>
+          <div class="col">
+            <figure class="rev">
+              <span class="aspas" aria-hidden="true">“</span>
+              <blockquote>Estrutura grande, com várias modalidades. Dá para fazer tudo num lugar só, e o ambiente é acolhedor. Treino aqui há bastante tempo e não troco.</blockquote>
+              <figcaption><strong>Aluna</strong>, exemplo</figcaption>
+            </figure>
+            <figure class="rev">
+              <span class="aspas" aria-hidden="true">“</span>
+              <blockquote>Eu não entendia nada de musculação, e os instrutores me ajudaram desde o primeiro dia. Lugar amplo e ventilado.</blockquote>
+              <figcaption><strong>Aluno</strong>, exemplo</figcaption>
+            </figure>
+            <figure class="foto-mosaico">
+              <img src="img/aval-halteres.webp" width="700" height="525" alt="Halteres pretos e vermelhos no suporte (foto ilustrativa)" loading="lazy">
+            </figure>
+          </div>
+          <div class="col">
+            <figure class="rev">
+              <span class="aspas" aria-hidden="true">“</span>
+              <blockquote>Jogo vôlei de areia à noite com os amigos. O professor é ótimo e a quadra está sempre bem cuidada.</blockquote>
+              <figcaption><strong>Aluna</strong>, exemplo</figcaption>
+            </figure>
+            <figure class="rev">
+              <span class="aspas" aria-hidden="true">“</span>
+              <blockquote>Faço pilates e gosto muito da equipe. Atendimento ótimo.</blockquote>
+              <figcaption><strong>Aluna</strong>, exemplo</figcaption>
+            </figure>
+            <figure class="rev">
+              <span class="aspas" aria-hidden="true">“</span>
+              <blockquote>Aparelhos novos e tudo sempre limpo. O pessoal é tranquilo e prestativo.</blockquote>
+              <figcaption><strong>Aluna</strong>, exemplo</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <details class="mais">
+          <summary class="btn btn--vazado"><span class="mais-txt">Ver mais avaliações</span><span class="menos">Ver menos avaliações</span></summary>
+          <div class="mosaico">
+            <div class="col">
+              <figure class="rev">
+                <span class="aspas" aria-hidden="true">“</span>
+                <blockquote>Meu filho começou no funcional kids e hoje está no muay thai. A equipe é um amor com ele.</blockquote>
+                <figcaption><strong>Mãe de aluno</strong>, exemplo</figcaption>
+              </figure>
+              <figure class="rev">
+                <span class="aspas" aria-hidden="true">“</span>
+                <blockquote>Tem de tudo nessa academia. Minha filha faz natação e ama.</blockquote>
+                <figcaption><strong>Mãe de aluna</strong>, exemplo</figcaption>
+              </figure>
+            </div>
+            <div class="col">
+              <figure class="rev">
+                <span class="aspas" aria-hidden="true">“</span>
+                <blockquote>Ambiente familiar: a gente é bem recebido da recepção aos professores. Muitas opções de atividade.</blockquote>
+                <figcaption><strong>Aluna</strong>, exemplo</figcaption>
+              </figure>
+              <figure class="rev">
+                <span class="aspas" aria-hidden="true">“</span>
+                <blockquote>Muitas opções de treino e de horário. Encaixa bem na minha rotina.</blockquote>
+                <figcaption><strong>Aluna</strong>, exemplo</figcaption>
+              </figure>
+            </div>
+            <div class="col">
+              <figure class="rev">
+                <span class="aspas" aria-hidden="true">“</span>
+                <blockquote>Além do treino, conheci gente nova. Hoje faço musculação, natação e dança.</blockquote>
+                <figcaption><strong>Aluna</strong>, exemplo</figcaption>
+              </figure>
+              <figure class="rev">
+                <span class="aspas" aria-hidden="true">“</span>
+                <blockquote>Espaço muito bom para futevôlei, beach tennis e natação. Dá para juntar os amigos e fazer esporte.</blockquote>
+                <figcaption><strong>Aluna</strong>, exemplo</figcaption>
+              </figure>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8. Dúvidas -->
+    <section class="sec" id="duvidas" aria-labelledby="titulo-duvidas">
+      <div class="wrap duvidas-grid">
+        <div>
+          <h2 class="tit tit--traco" id="titulo-duvidas"><strong>Dúvidas</strong> <span class="leve">antes de ir</span></h2>
+        </div>
+        <div>
+          <details class="duv" open>
+            <summary>Posso fazer uma aula experimental? <span class="sinal" aria-hidden="true"></span></summary>
+            <p>Pode. Mande uma mensagem no WhatsApp dizendo a modalidade e a gente marca o dia.</p>
+          </details>
+          <details class="duv">
+            <summary>Criança pode treinar na Rooms? <span class="sinal" aria-hidden="true"></span></summary>
+            <p>Pode. Tem Vôlei Kids, Cross Kids, Jiu-Jitsu Kids, Muay Thai Kids e natação.</p>
+          </details>
+          <details class="duv">
+            <summary>Que horas a musculação abre? <span class="sinal" aria-hidden="true"></span></summary>
+            <p>Segunda a sexta, das 5h às 22h. Sábado, das 8h às 17h. Domingo, das 9h às 13h.</p>
+          </details>
+          <details class="duv">
+            <summary>Quais os horários da natação, da hidro, do pilates e do beach tennis? <span class="sinal" aria-hidden="true"></span></summary>
+            <p>Variam: pergunte pelo WhatsApp e a recepção passa os horários livres.</p>
+          </details>
+          <details class="duv">
+            <summary>Nunca treinei. Vou conseguir? <span class="sinal" aria-hidden="true"></span></summary>
+            <p>Vai. Os instrutores acompanham quem está começando.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Formulário -->
+    <section class="sec sec--junto" id="contato" aria-labelledby="titulo-contato">
+      <div class="wrap contato-grid">
+        <figure class="contato-foto">
+          <img src="img/fachada.webp" width="739" height="1460" alt="Prédio de vidro iluminado à noite (foto ilustrativa)" loading="lazy">
+        </figure>
+        <div>
+          <h2 class="tit tit--traco" id="titulo-contato"><strong>Venha conhecer a Rooms</strong> <span class="leve">a primeira aula é para experimentar</span></h2>
+          <form class="form" data-form action="https://wa.me/553400000000" method="get" target="_blank" novalidate>
+            <div class="campo">
+              <label for="campo-nome">Seu nome</label>
+              <input type="text" id="campo-nome" name="nome" autocomplete="given-name" required aria-describedby="erro-nome">
+              <p class="erro" id="erro-nome" role="alert" hidden></p>
+            </div>
+            <div class="campo">
+              <label for="campo-modalidade">Modalidade</label>
+              <select id="campo-modalidade" name="modalidade" required aria-describedby="erro-modalidade">
+                <option value="">Escolha a modalidade</option>
+                <option>Musculação</option>
+                <option>Cross</option>
+                <option>Jiu-jitsu</option>
+                <option>Muay thai</option>
+                <option>Fitdance</option>
+                <option>K-Pop</option>
+                <option>Pilates</option>
+                <option>Calistenia</option>
+                <option>Vôlei</option>
+                <option>Futevôlei</option>
+                <option>Beach tennis</option>
+                <option>Natação</option>
+                <option>Hidroginástica</option>
+                <option>Aulas para crianças</option>
+              </select>
+              <p class="erro" id="erro-modalidade" role="alert" hidden></p>
+            </div>
+            <fieldset class="campo">
+              <legend>Melhor período</legend>
+              <div class="periodos">
+                <label><input type="radio" name="periodo" value="manhã" required><span>Manhã</span></label>
+                <label><input type="radio" name="periodo" value="tarde"><span>Tarde</span></label>
+                <label><input type="radio" name="periodo" value="noite"><span>Noite</span></label>
+              </div>
+              <p class="erro" id="erro-periodo" role="alert" hidden></p>
+            </fieldset>
+            <button class="btn" type="submit">Quero conhecer a Rooms</button>
+            <p class="form-dica">O WhatsApp abre com a sua mensagem pronta. É só enviar.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Como chegar -->
+    <section class="sec sec--cinza" id="como-chegar" aria-labelledby="titulo-chegar">
+      <div class="wrap chegar-grid">
+        <div>
+          <h2 class="tit tit--traco" id="titulo-chegar"><strong>Como chegar</strong></h2>
+          <p class="lead">Endereço de exemplo, em Uberlândia.</p>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Uberl%C3%A2ndia%20MG" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
+        <iframe class="mapa" title="Mapa do Google com a cidade de Uberlândia (endereço de exemplo)" src="https://www.google.com/maps?q=Uberl%C3%A2ndia%20MG&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <p class="rooms-gigante" aria-hidden="true">ROOMS</p>
+      <div class="rodape-cols">
+        <div class="logo-rodape">
+          <img src="img/logo.webp" width="174" height="40" alt="Rooms Fitness">
+        </div>
+        <div>
+          <p class="rot">Contato:</p>
+          <p>
+            <a href="https://wa.me/553400000000" target="_blank" rel="noopener">WhatsApp</a><br>
+            <a href="tel:+553400000000">(34) 0000-0000</a><br>
+            <a href="mailto:contato@exemplo.com">contato@exemplo.com</a>
+          </p>
+        </div>
+        <div>
+          <p class="rot">Instagram:</p>
+          <p>@exemplo</p>
+        </div>
+        <div>
+          <p>Endereço de exemplo, Uberlândia (MG)</p>
+        </div>
+      </div>
+      <div class="rodape-fim">
+        <p>Página de demonstração feita com o Radar. Não é o site oficial da Rooms Fitness.</p>
+        <p>Fotos ilustrativas do Pexels (<a href="CREDITOS.txt">veja os créditos</a>).</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

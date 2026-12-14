@@ -18,7 +18,11 @@ TypeScript · React · Fastify · SQLite · MapLibre · Cloudflare Pages · Clau
 
 ## Vídeo
 
-[Assista à demonstração do app (36 s)](video/radar-demonstracao.mp4)
+
+
+https://github.com/user-attachments/assets/efb6d13b-71b4-441f-83ad-a92883884550
+
+
 
 ## Uma página feita com o Radar
 

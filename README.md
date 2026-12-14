@@ -6,6 +6,36 @@ App local que encontra negócios de Uberlândia com presença online fraca, dá 
 
 Eu estava procurando emprego e trabalhos como freelancer, e precisava de uma nova fonte de renda. Na mesma época vi um vídeo de um desenvolvedor de fora com um app parecido, para outro fim, e achei o design muito bonito e organizado. A ideia de juntar os negócios locais de Uberlândia e dar uma nota para cada um veio de mim. O vídeo foi o empurrão para começar.
 
+## Vídeo
+
+[Assista à demonstração (36 s)](video/radar-demonstracao.mp4)
+
+## Telas
+
+As telas abaixo usam dados de demonstração: negócios, CNPJs, notas e resultados são inventados. Por isso aparecem negócios fechados e valores, que não são os meus números reais (veja o status mais abaixo).
+
+**Início:** o resumo do dia e os próximos passos.
+
+![Tela Início do Radar com o funil e os próximos passos, com dados inventados](telas/01-inicio.png)
+
+**Mapa:** os negócios de Uberlândia num raio de busca, coloridos pela etapa.
+
+![Mapa de Uberlândia com os pontos dos negócios de demonstração e o resumo da área](telas/02-mapa.png)
+
+**Funil:** os negócios em cada etapa, com a nota de 0 a 100.
+
+![Tela Funil com a lista de negócios para decidir e suas notas](telas/03-funil.png)
+
+**Propostas:** a ficha do negócio e a página de proposta dentro de um celular.
+
+![Tela Propostas com a ficha de um negócio de demonstração e a página no celular](telas/04-proposta-celular.png)
+
+**Resultados:** abordagens, reuniões e fechamentos, por nicho e por faixa de nota.
+
+![Tela Resultados com números de demonstração](telas/05-resultados.png)
+
+A foto de consultório na página de exemplo é ilustrativa, do Unsplash.
+
 ## Como funciona
 
 1. **Importação.** Baixa a base aberta de CNPJ da Receita Federal e guarda só as empresas ativas de Uberlândia.

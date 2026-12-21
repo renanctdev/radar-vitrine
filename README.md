@@ -34,7 +34,7 @@ Esta é uma proposta **não encomendada**: fiz para mostrar ao dono do negócio,
 
 Complexo esportivo em Uberlândia, com academia, quadras e piscina no mesmo prédio, e sem site. A ideia era "um prédio, muitas salas: cada um da família treina o seu esporte, todos no mesmo endereço". A página tem salas que passam de lado, uma grade de horários por dia, um formulário que já abre o WhatsApp com a mensagem pronta e um texto que se acende conforme a pessoa rola a página. Os preços aparecem como "R$ XX" de propósito: a página nunca inventa um número, e o valor fica para o dono preencher.
 
-O link acima é uma **cópia de demonstração**: o nome e a logo são da academia, mas o endereço, as avaliações, os contatos e as fotos foram trocados por exemplos. A proposta de verdade, que eu mostro ao dono, usa as fotos da própria academia e as avaliações reais do Google.
+O link acima é uma **cópia de demonstração**: o nome é da academia, mas a logo foi ocultada, e o endereço, as avaliações, os contatos e as fotos foram trocados por exemplos. A proposta de verdade, que eu mostro ao dono, usa as fotos da própria academia e as avaliações reais do Google.
 
 ![Primeira tela da página de demonstração da Rooms Fitness no computador](paginas/rooms-computador.jpg)
 

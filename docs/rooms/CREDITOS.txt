@@ -1,7 +1,7 @@
 CRÉDITOS: página de demonstração da Rooms Fitness, feita com o Radar
 
 Esta é uma cópia de demonstração de uma proposta não encomendada. Não é o site oficial da Rooms Fitness.
-Endereço, avaliações, contatos e fotos são de exemplo. O nome e a logo são do negócio.
+Endereço, avaliações, contatos e fotos são de exemplo. O nome é do negócio, e a logo foi ocultada.
 
 == FOTOS (todas do Pexels, licença do Pexels: uso comercial permitido, sem obrigação de dar crédito) ==
 São fotos ilustrativas: nenhuma é da Rooms Fitness.

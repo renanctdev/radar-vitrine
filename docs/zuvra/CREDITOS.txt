@@ -1,10 +1,10 @@
-CRÉDITOS: página de demonstração da Rooms Fitness, feita com o Radar
+CRÉDITOS: página de demonstração da Zuvra Fitness, feita com o Radar
 
-Esta é uma cópia de demonstração de uma proposta não encomendada. Não é o site oficial da Rooms Fitness.
-Endereço, avaliações, contatos e fotos são de exemplo. O nome é do negócio, e a logo foi ocultada.
+Esta é uma cópia de demonstração de uma proposta não encomendada. A Zuvra Fitness é uma academia fictícia.
+Nome, logo, endereço, avaliações, contatos e fotos são de exemplo.
 
 == FOTOS (todas do Pexels, licença do Pexels: uso comercial permitido, sem obrigação de dar crédito) ==
-São fotos ilustrativas: nenhuma é da Rooms Fitness.
+São fotos ilustrativas.
 Link de cada foto: https://www.pexels.com/photo/NUMERO/
 
 - img/hero-computador.webp e img/fachada.webp  Pexels nº 7824271  "Glass Panel Building Exterior During Night Time"

@@ -1,4 +1,4 @@
-/* Rooms Fitness: proposta de landing page. CSS simples, sem build. */
+/* Zuvra Fitness: proposta de landing page. CSS simples, sem build. */
 
 @font-face {
   font-family: "Unbounded";
@@ -669,7 +669,7 @@ html:not(.js) .topo {
   }
 }
 
-/* A semana na Rooms */
+/* A semana na Zuvra */
 .musc {
   display: grid;
   gap: 14px;
@@ -1305,7 +1305,7 @@ html:not(.js) .topo {
   color: #fff;
   text-decoration-color: #fff;
 }
-.rooms-gigante {
+.nome-gigante {
   display: block;
   margin: 0 0 clamp(40px, 6vw, 72px);
   font-family: var(--f-tit);

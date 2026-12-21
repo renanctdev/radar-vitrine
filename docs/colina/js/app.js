@@ -1,4 +1,4 @@
-/* Zuvra Fitness: comportamentos da página. JavaScript simples, sem biblioteca. */
+/* Colina Fitness: comportamentos da página. JavaScript simples, sem biblioteca. */
 (function () {
   'use strict';
 

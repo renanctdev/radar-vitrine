@@ -28,19 +28,19 @@ https://github.com/user-attachments/assets/efb6d13b-71b4-441f-83ad-a92883884550
 
 Esta página nasceu de uma proposta **não encomendada**: fiz a original para mostrar ao dono de uma academia de verdade, que não é meu cliente. Aqui ela aparece com uma academia fictícia no lugar.
 
-### Zuvra Fitness (academia fictícia)
+### Colina Fitness (academia fictícia)
 
-**[Abrir a página de demonstração](https://renanctdev.github.io/radar-vitrine/zuvra/)** (funciona no celular e no computador)
+**[Abrir a página de demonstração](https://renanctdev.github.io/radar-vitrine/colina/)** (funciona no celular e no computador)
 
 A academia da proposta original tem musculação, quadras e piscina no mesmo prédio, e não tinha site. A ideia era "um prédio, muitas salas: cada um da família treina o seu esporte, todos no mesmo endereço". A página tem salas que passam de lado, uma grade de horários por dia, um formulário que já abre o WhatsApp com a mensagem pronta e um texto que se acende conforme a pessoa rola a página. Os preços aparecem como "R$ XX" de propósito: a página nunca inventa um número, e o valor fica para o dono preencher.
 
 O link acima é uma **cópia de demonstração**: o nome e a logo são inventados, e o endereço, as avaliações, os contatos e as fotos foram trocados por exemplos. A proposta original usa o nome e as fotos da própria academia e as avaliações reais do Google.
 
-![Primeira tela da página de demonstração da Zuvra Fitness no computador](paginas/zuvra-computador.jpg)
+![Primeira tela da página de demonstração da Colina Fitness no computador](paginas/colina-computador.jpg)
 
-![Seções "As salas da Zuvra" e "Avaliações" da página de demonstração no computador](paginas/zuvra-secoes.jpg)
+![Seções "As salas da Colina" e "Avaliações" da página de demonstração no computador](paginas/colina-secoes.jpg)
 
-![Três telas da página da Zuvra no celular](paginas/zuvra-celular.jpg)
+![Três telas da página da Colina no celular](paginas/colina-celular.jpg)
 
 Outras cinco estão no ar: outra academia, uma clínica de olhos, duas clínicas odontológicas e um escritório de advocacia.
 
